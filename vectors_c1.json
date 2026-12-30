@@ -1,0 +1,62 @@
+{
+ "V1_text_enc_acoustic_gen0": {
+  "frame": "c133a1b2c3d4112233441e1e0007ff695a230a22ba1cbd30b8e1cbf64218ed7dc5",
+  "header": "c133a1b2c3d4112233441e1e0007ff695a23",
+  "key_len": 10,
+  "nonce": "112233441e1e000700000000",
+  "k_enc": "668ece8fb85e38741a1a36d86d514464de6aa9bc6fa0cc294fd78ac0cf1242cf",
+  "k_e2e": "b65a1fddac2364e0d273c64a98cee14c0518c0f80c3bf15a522d1887c74b822f",
+  "plaintext": "hello mesh",
+  "tag": "18ed7dc5",
+  "symbols": [
+   48,
+   19,
+   14,
+   33,
+   44,
+   44,
+   15,
+   20,
+   4,
+   18,
+   8,
+   51,
+   17,
+   1,
+   56,
+   30,
+   0,
+   0,
+   31,
+   63,
+   26,
+   21,
+   40,
+   35
+  ]
+ },
+ "V2_hello_empty_rf_gen5": {
+  "frame": "c101ffffffff1122334400640001ff00f22c40b85a2f91",
+  "key_len": 64,
+  "k_hop": "282d72710768194d186f39dac27a11c9cb189fb893ff14a82488cd5abf441f90",
+  "tag": "b85a2f91"
+ },
+ "V3_relayed_V1_to_rf": {
+  "frame": "c133a1b2c3d4112233441e1e0007ef54d67d0a22ba1cbd30b8e1cbf64218ed7dc5"
+ },
+ "V4_ghost_ack": {
+  "word54": "0x166cb0f5000716",
+  "symbols": [
+   22,
+   27,
+   11,
+   3,
+   53,
+   0,
+   0,
+   28,
+   22
+  ]
+ },
+ "V5_src_from_zero_pubkey": "0x320b5ea9"
+}
